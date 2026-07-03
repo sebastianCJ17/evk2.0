@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+}
+
+/* Custom scrollbar matching premium theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #111110;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1d1d1b;
+  border: 2px solid #111110;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #666a66;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #1d1d1b;
+}
+
+body {
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
